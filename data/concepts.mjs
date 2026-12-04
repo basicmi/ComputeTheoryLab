@@ -346,7 +346,7 @@ export const concepts=[
     ],
     "reference": "Deutsch, Quantum theory, the Church–Turing principle and the universal quantum computer (1985)",
     "question": "在何种条件下，物理 Church–Turing 论题的解释或模型不再适用？"
-  }
+  },
 {
   "id": "it-from-bit",
   "domain": 7,
