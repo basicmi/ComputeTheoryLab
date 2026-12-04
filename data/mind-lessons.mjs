@@ -1,0 +1,9 @@
+export const mindLessons=[
+{id:'turing-test',title:'图灵测试：行为与智能判断',body:'图灵测试把问题转化为文本交互中的行为判别。通过测试说明观察者难以仅凭对话区分对象，不等价于证明内部机制、理解或主观体验相同。测试结果依赖评估者、任务和交互条件。',question:'行为等价能支持哪些结论，又有哪些结论不能由此推出？',ref:'Turing, Computing Machinery and Intelligence (1950).'},
+{id:'functionalism',title:'功能主义：心智状态的因果角色',body:'功能主义通常以状态在输入、其他内部状态与输出之间的因果角色刻画心理状态。它允许不同物理载体实现相似功能组织；但关于何种功能组织足以产生意识，存在持续争论。',question:'相同输入输出行为是否意味着内部因果结构也相同？',ref:'Putnam, Psychological Predicates (1967); Block, Troubles with Functionalism (1978).'},
+{id:'embodied',title:'具身认知：身体与环境耦合',body:'具身与情境化认知研究强调认知过程与身体、行动及环境之间的耦合。它挑战把认知完全等同于脱离环境的符号操作，但不同理论对身体作用的强弱主张并不相同。',question:'移除感知行动闭环后，任务表现和内部状态会怎样改变？',ref:'Varela, Thompson & Rosch, The Embodied Mind (1991).'},
+{id:'workspace',title:'全局工作空间理论（GWT/GNW）',body:'工作空间理论将意识访问与信息在多个专门处理系统间的广泛可用性联系起来。GNW 版本提出点火式、长程广播等神经机制假说。计算模型可测试竞争、阈值和广播，但模拟广播本身不是意识证明。',question:'局部处理何时胜出并成为全局可访问内容？',ref:'Baars, A Cognitive Theory of Consciousness (1988); Dehaene & Changeux, Experimental and Theoretical Approaches to Conscious Processing (2011).'},
+{id:'iit',title:'整合信息理论（IIT）：结构与因果整合',body:'IIT 尝试从系统内在因果结构及其不可约性刻画意识。不同版本的形式化、系统边界、计算可行性及其经验预测受到讨论。简单的连接度或信息流量指标不能替代正式 Φ 计算。',question:'系统分解成独立子系统后，哪些因果约束会消失？',ref:'Tononi, An Information Integration Theory of Consciousness (2004); Oizumi, Albantakis & Tononi (2014).'},
+{id:'self-model',title:'自我模型与元认知',body:'自我模型可指系统对自身状态、能力、边界或行动结果的内部表征。元认知研究可用置信度校准、错误监测和策略调整进行操作化测量；这些指标不自动推出现象意识。',question:'如何区分准确的自我监测、语言报告与真正改善决策的元认知？',ref:'Metcalfe & Shimamura (eds.), Metacognition (1994).'},
+{id:'hard-problem',title:'主观体验与解释鸿沟',body:'关于现象意识的争论涉及为何以及如何存在“体验是什么样”的主观感受。行为、功能、神经相关物与主观体验报告是不同证据层次。哲学论证不能单独替代经验研究，经验指标也不能自动解决形而上学争论。',question:'哪些可观察证据能约束意识理论，哪些问题仍属于概念解释？',ref:'Chalmers, Facing Up to the Problem of Consciousness (1995).'}
+];
