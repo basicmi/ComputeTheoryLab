@@ -1,0 +1,26 @@
+name: Validate ComputeTheoryLab
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build-and-smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: find assets/js data tests -type f \( -name '*.js' -o -name '*.mjs' \) -exec node --check {} \;
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          mkdir -p /tmp/ctl-site
+          ln -s "$GITHUB_WORKSPACE" /tmp/ctl-site/ComputeTheoryLab
+          python3 -m http.server 4173 --directory /tmp/ctl-site &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:4173/ComputeTheoryLab/ >/dev/null && break; sleep 1; done
+          npm run smoke
