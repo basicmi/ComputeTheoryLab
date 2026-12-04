@@ -1,6 +1,6 @@
 # Roadmap
 V0.2: modular atlas, research dossier, editable Turing machine, CI.
-V0.3: deeper computability, lambda reduction and proof examples.
+V0.3: computability lessons, capture-avoiding normal-order lambda reducer, Turing presets and regression tests. Future: richer formulas and graph visualization.
 V0.4: complexity and emergence.
 V0.5: physics of computation.
 V0.6: artificial life and BFF-inspired experiments.
