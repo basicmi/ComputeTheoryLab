@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';import {parse,print,reduce,free,examples} from '../assets/js/lambda-engine.mjs';
+function normal(s){let t=parse(s);for(let i=0;i<100;i++){const n=reduce(t);if(!n)return t;t=n}throw Error('limit')}
+assert.equal(print(normal('(λx.x) a')),'a');const c=normal('(λx.λy.x) y');assert.equal(print(c),'λv0.y');assert.deepEqual([...free(c)],['y']);assert.equal(print(normal(examples[2][1])),'λf.λx.f (f x)');assert.equal(print(normal(examples[3][1])),'a');const omega=parse(examples[4][1]);assert.equal(print(reduce(omega)),print(omega));assert.throws(()=>parse('(λx.x'));assert.throws(()=>parse('x @ y'));assert.equal(print(normal('(λx.λx.x) y')),'λx.x');console.log('Lambda tests passed');
