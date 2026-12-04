@@ -1,0 +1,2 @@
+import {unary} from '../assets/js/turing-engine.mjs';
+export const presets=[{name:'一元数加一',input:'111',rules:unary},{name:'二进制加一',input:'1011',rules:[['q0','0','0','R','q0'],['q0','1','1','R','q0'],['q0','_','_','L','carry'],['carry','1','0','L','carry'],['carry','0','1','S','HALT'],['carry','_','1','S','HALT']]},{name:'逐位取反',input:'10110',rules:[['q0','0','1','R','q0'],['q0','1','0','R','q0'],['q0','_','_','S','HALT']]},{name:'无限右移（已知循环行为）',input:'',rules:[['q0','_','_','R','q0']]}];
