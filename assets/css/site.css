@@ -5,3 +5,4 @@ header{position:sticky;top:0;background:#f8f6ef;z-index:5;flex-wrap:wrap;gap:12p
 #physics-lab article{margin:16px 0}#ph-temp,#ph-bits,#ph-input{width:110px}#ph-weights{max-width:220px}
 #life-lab article{margin:16px 0}#life-lab canvas{width:100%;height:auto;display:block;background:#eeeee6}#life-lab pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eeeee6;color:#263746;padding:12px;border-radius:5px;font-size:12px}#life-lab input[type=number]{width:100px}
 #mind-lab article{margin:16px 0}#mind-signals{display:grid;gap:10px;margin:14px 0}.mind-signal{display:grid;grid-template-columns:140px 1fr;gap:12px;align-items:center}#mind-lab input[type=range]{max-width:100%}
+#universe-lab article{margin:16px 0}#universe-lab canvas{display:block;background:#f0efe8;max-width:100%}#universe-lab input[type=number]{width:110px}

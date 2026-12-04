@@ -1,0 +1,9 @@
+export const universeLessons=[
+{id:'digital-physics',title:'数字物理学：离散状态与更新规则',body:'数字物理学研究物理实在是否可能具有离散、信息论或计算结构。离散模型可以重现某些现象，并不意味着自然界本体必然离散；连续理论也可能有离散数值表示。必须提出能区分竞争理论的经验预测。',question:'什么观测能区分“离散本体”与“连续理论的离散近似”？',ref:'Zuse, Rechnender Raum (1969); Fredkin, Digital Mechanics (1990).'},
+{id:'it-from-bit',title:'It from Bit：物理实在与信息',body:'Wheeler 的 It from Bit 是关于物理实在与信息、观测和可回答问题之间关系的纲领性表达。它不是已经验证的物理定律。需要区分信息作为描述工具、物理可记录信息与本体论主张。',question:'信息在该主张中是认识论工具，还是物理本体？怎样使两者可区分？',ref:'Wheeler, Information, Physics, Quantum: The Search for Links (1989).'},
+{id:'physical-ct',title:'物理 Church–Turing 论题',body:'物理 Church–Turing 论题的不同版本讨论物理可实现过程是否能由通用计算机模拟。需明确模拟是精确还是近似、输出精度、资源复杂度以及允许的物理过程。它不是数学 Church–Turing 论题的简单改写。',question:'若某物理过程可模拟，但资源随精度指数增长，是否满足所讨论的版本？',ref:'Deutsch, Quantum theory, the Church–Turing principle and the universal quantum computer (1985).'},
+{id:'computational-irreducibility',title:'计算不可约性',body:'计算不可约性通常指某些系统的长期演化无法显著优于逐步执行规则来预测。它是针对特定模型、问题和预测目标的主张，不意味着所有复杂系统都不可预测，也不等于数学不可判定性。',question:'如何用可复现实验比较直接演化与预测算法的计算成本？',ref:'Wolfram, A New Kind of Science (2002).'},
+{id:'ca-universe',title:'元胞自动机宇宙模型',body:'元胞自动机以局部、离散更新规则构造时空演化。它适合研究局部性、因果锥和宏观图样，但简单格点模拟本身不能复现已知物理学，也不能证明宇宙由元胞组成。',question:'哪些对称性、守恒量和连续极限是物理模型必须恢复的？',ref:'Wolfram (2002); Toffoli & Margolus, Cellular Automata Machines (1987).'},
+{id:'quantum-spacetime',title:'量子信息与时空：研究假说',body:'量子信息、纠缠与时空结构之间存在活跃研究方向，例如全息原理及纠缠与几何的联系。不同框架的适用条件和解释并不相同，不能简化为“时空就是量子比特”。',question:'在何种理论框架和极限下，几何量可以从纠缠结构中恢复？',ref:'Van Raamsdonk, Building up spacetime with quantum entanglement (2010).'},
+{id:'simulation-argument',title:'模拟论证与宇宙模拟',body:'模拟论证是哲学概率论证，依赖关于文明存续、模拟数量和观察者选择的假设。它不构成我们处于模拟中的经验性证据。模拟物理系统所需资源的估算必须先定义精度、状态变量和时间跨度。',question:'哪些前提是经验可约束的，哪些是先验或人择假设？',ref:'Bostrom, Are You Living in a Computer Simulation? (2003).'}
+];

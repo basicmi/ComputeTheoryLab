@@ -346,5 +346,91 @@ export const concepts=[
     ],
     "reference": "Deutsch, Quantum theory, the Church–Turing principle and the universal quantum computer (1985)",
     "question": "在何种条件下，物理 Church–Turing 论题的解释或模型不再适用？"
-  }
+  },
+{
+  "id": "it-from-bit",
+  "domain": 7,
+  "name": "It from Bit",
+  "en": "It from Bit",
+  "kind": "研究纲领",
+  "definition": "Wheeler 提出的纲领性表达，探讨物理实在与信息、观测及可回答问题的关系。",
+  "model": "需区分信息作为描述、物理记录与本体论主张。",
+  "example": "测量结果以可记录的经典信息呈现。",
+  "limit": "不是已确立的物理定律，也未证明物质由比特构成。",
+  "related": [
+    "digital-physics",
+    "quantum-spacetime"
+  ],
+  "reference": "Wheeler, Information, Physics, Quantum (1989)",
+  "question": "信息在此是认识论工具还是物理本体？"
+},
+{
+  "id": "computational-irreducibility",
+  "domain": 7,
+  "name": "计算不可约性",
+  "en": "Computational irreducibility",
+  "kind": "计算哲学主张",
+  "definition": "某些系统的长期演化可能无法显著快于逐步执行规则来预测。",
+  "model": "比较直接演化成本与预测算法成本。",
+  "example": "元胞自动机长期状态预测。",
+  "limit": "不等于数学不可判定性，也不是所有系统都不可预测。",
+  "related": [
+    "ca",
+    "digital-physics"
+  ],
+  "reference": "Wolfram, A New Kind of Science (2002)",
+  "question": "如何实证比较预测与逐步模拟的计算成本？"
+},
+{
+  "id": "quantum-spacetime",
+  "domain": 7,
+  "name": "量子信息与时空",
+  "en": "Quantum information and spacetime",
+  "kind": "前沿研究方向",
+  "definition": "研究量子纠缠结构与时空几何之间可能存在的关系。",
+  "model": "在特定理论框架和极限下研究纠缠量与几何量的对应。",
+  "example": "全息理论中的纠缠熵与几何面积关系。",
+  "limit": "不能简化为时空就是量子比特；结论依赖具体理论框架。",
+  "related": [
+    "quantum",
+    "it-from-bit"
+  ],
+  "reference": "Van Raamsdonk, Building up spacetime with quantum entanglement (2010)",
+  "question": "哪些几何量可在何种条件下从纠缠结构恢复？"
+},
+{
+  "id": "simulation-argument",
+  "domain": 7,
+  "name": "模拟论证",
+  "en": "Simulation argument",
+  "kind": "哲学论证",
+  "definition": "依据文明存续、模拟数量和观察者选择等假设构造的概率论证。",
+  "model": "结论依赖多个条件概率与人择假设。",
+  "example": "分析后人类文明运行祖先模拟的可能性。",
+  "limit": "不是我们生活在模拟中的经验性证据。",
+  "related": [
+    "digital-physics",
+    "physical-ct"
+  ],
+  "reference": "Bostrom, Are You Living in a Computer Simulation? (2003)",
+  "question": "哪些前提可由经验约束，哪些依赖先验假设？"
+},
+{
+  "id": "causal-cone",
+  "domain": 7,
+  "name": "因果锥与局部性",
+  "en": "Causal cone and locality",
+  "kind": "模型性质",
+  "definition": "局部更新规则限制扰动在每一步能影响的最大空间范围。",
+  "model": "半径 r 的局部规则，t 步影响范围最多扩展 rt。",
+  "example": "一维半径 1 元胞自动机形成三角形影响区域。",
+  "limit": "格点模型的因果锥不等于相对论时空光锥。",
+  "related": [
+    "ca",
+    "digital-physics",
+    "physical-ct"
+  ],
+  "reference": "Toffoli & Margolus, Cellular Automata Machines (1987)",
+  "question": "离散局部性如何在连续极限中恢复洛伦兹对称性？"
+}
 ];
