@@ -1,0 +1,9 @@
+export const lifeLessons=[
+{id:'quine',title:'Quine：程序如何输出自身？',body:'Quine 是在某个编程语言中不读取自身源文件、仍能输出自身源代码的程序。它展示代码与数据可以互相编码，但不等于物理自复制：没有复制硬件、原料获取、错误校正或自我维持。',question:'自描述程序与制造自身运行环境的机器之间还缺少哪些机制？',ref:'Quine 是计算机科学中的经典构造；可参阅 Hofstadter, Gödel, Escher, Bach (1979) 对自指的讨论。'},
+{id:'constructor',title:'通用构造器：描述、执行与复制',body:'冯·诺依曼自复制自动机思想区分构造器、描述复制器和控制机制。描述既要被读取以构造机器，也要被复制以传给后代。抽象模型中的自复制不能自动解决物质环境、能量和制造精度问题。',question:'如何把“复制描述”与“执行描述”作为两个独立操作进行实验？',ref:'von Neumann, Theory of Self-Reproducing Automata (1966).'},
+{id:'raf',title:'自催化网络与 RAF 条件',body:'在反应网络抽象中，RAF（reflexively autocatalytic and food-generated）集合要求每个反应被集合中的分子催化，并且反应物可由外部食物集通过集合内反应生成。满足形式条件不保证实际化学动力学稳定或生命属性。',question:'改变食物集、催化关系或反应物，RAF 闭包何时消失？',ref:'Hordijk & Steel, Detecting autocatalytic, self-sustaining sets in chemical reaction systems (2004).'},
+{id:'digital-life',title:'数字生命：复制、变异与选择',body:'数字生命模型以有限资源和复制规则构造可演化群体。遗传、变异与差异繁殖是演化模型的组成机制；观察到适应度上升并不自动意味着开放式演化或真实生命。',question:'关闭突变、选择或资源竞争，群体动态会发生什么变化？',ref:'Ray, An Approach to the Synthesis of Life (1991).'},
+{id:'symbiogenesis',title:'共生发生与演化层级',body:'内共生提供了谱系融合及细胞器起源的重要案例。分析共生需要追踪遗传传递、相互依赖、个体边界与选择层级，不能将任何协作都称为共生发生。',question:'什么时候两个复制实体成为一个更高层次的演化单位？',ref:'Margulis, Origin of Eukaryotic Cells (1970).'},
+{id:'open-ended',title:'开放式演化：复杂性会持续增加吗？',body:'开放式演化指系统能够持续产生新颖且有意义的适应，而不是仅仅长期变化或适应度增长。有限基因组、固定任务和封闭资源常导致停滞；评估需要多维新颖性与生态互动指标。',question:'如何区分新颖性、复杂度增加和适应度提升？',ref:'Taylor, Smith, Bedau et al., Open-Ended Evolution: Perspectives from the OEE Workshop in York (2016).'},
+{id:'bff',title:'BFF 人工生命：复现前先核对机制',body:'本项目先提供可复现的最小演化与自催化模型。BFF 的具体机制、原始论文、代码版本和实验参数仍需依据原始资料核验；本实验不是 BFF 复现，不应把通用数字演化模型称作 BFF。',question:'哪些必要机制和评价指标必须从原论文逐项提取？',ref:'原始 BFF 论文及实现链接待核验；当前页面不作复现声明。'}
+];

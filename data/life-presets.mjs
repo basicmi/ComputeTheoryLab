@@ -1,0 +1,1 @@
+export const scenarios=[{id:'baseline',name:'基准演化',mutation:.01,selection:false},{id:'high-mutation',name:'高突变率',mutation:.08,selection:false},{id:'selection',name:'选择压力',mutation:.01,selection:true}];
