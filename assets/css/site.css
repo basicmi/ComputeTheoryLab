@@ -11,3 +11,5 @@ header{position:sticky;top:0;background:#f8f6ef;z-index:5;flex-wrap:wrap;gap:12p
 #theory-graph .card{margin:12px 0}.tg-scroll{overflow:auto;border:1px solid #dcdcd2;background:#faf9f2;border-radius:6px}.tg-scroll svg{display:block;width:100%;min-width:1100px;height:auto}.tg-scroll g:focus-visible rect{stroke:#b27d3d;stroke-width:4}.tg-link{background:#e6e9e2;color:#263746;border:1px solid #bdc8bf;padding:4px 8px;margin:3px}#tg-detail button{margin:4px}#rw-concepts .pill{margin:3px}#rw-concepts button{margin:3px;padding:2px 6px}
 
 #experiment-runner input[type=number]{width:110px}#er-results{margin:12px 0}.rw-item pre{max-height:250px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f0efe8;padding:8px}
+
+#lit-list{margin-top:16px}.lit-entry{min-width:0;overflow-wrap:anywhere}.lit-entry textarea{min-height:80px;margin:8px 0}.lit-entry h3{font-size:18px}#cit-source,#cit-item{width:100%;min-width:0}#rw-citations p{white-space:pre-wrap}

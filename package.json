@@ -2,7 +2,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/engine.test.mjs && node tests/data.test.mjs && node tests/lambda.test.mjs && node tests/presets.test.mjs && node tests/complexity.test.mjs && node tests/physics.test.mjs && node tests/life.test.mjs && node tests/mind.test.mjs && node tests/universe.test.mjs && node tests/research-workspace.test.mjs && node tests/theory-graph.test.mjs && node tests/experiment-registry.test.mjs",
+    "test": "node tests/engine.test.mjs && node tests/data.test.mjs && node tests/lambda.test.mjs && node tests/presets.test.mjs && node tests/complexity.test.mjs && node tests/physics.test.mjs && node tests/life.test.mjs && node tests/mind.test.mjs && node tests/universe.test.mjs && node tests/research-workspace.test.mjs && node tests/theory-graph.test.mjs && node tests/experiment-registry.test.mjs && node tests/evidence.test.mjs",
     "smoke": "node tests/smoke.mjs"
   },
   "devDependencies": {
