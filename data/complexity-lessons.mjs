@@ -1,0 +1,7 @@
+export const complexityLessons=[
+{id:'wolfram',title:'Wolfram 四类：从静止到复杂结构',body:'I 类趋于均匀，II 类形成稳定或周期结构，III 类表现为不规则行为，IV 类出现局部持续结构与复杂相互作用。常见示例为规则 0、4、30、110；分类依赖初始条件和观测尺度，不是由有限图样自动证明的严格分类。',question:'同一个规则在单点和随机初态下是否仍属于相同的观测类型？',ref:'Wolfram, Statistical Mechanics of Cellular Automata (1983); Cook, Universality in Elementary Cellular Automata (2004).'},
+{id:'chaos',title:'混沌：确定性不等于可预测性',body:'Logistic Map: xₙ₊₁ = r xₙ(1−xₙ)。随着 r 改变可出现固定点、周期倍增、混沌及周期窗口。初始条件的微小差异可能放大；有限精度计算与有限样本不能证明真实系统的混沌。',question:'改变 r，比较相邻初态轨迹；哪些参数下差异衰减？',ref:'May, Simple Mathematical Models with Very Complicated Dynamics, Nature (1976).'},
+{id:'fractal',title:'分形：重复规则与非整数维数',body:'Sierpiński 三角形每次保留 3 个缩小为 1/2 的相似副本。在满足相似结构条件时维数 D = log 3 / log 2。有限深度绘图只是极限分形的近似。',question:'为什么图形复杂并不意味着生成算法很长？',ref:'Falconer, Fractal Geometry: Mathematical Foundations and Applications.'},
+{id:'information',title:'信息量、压缩与算法复杂性',body:'单点 Shannon 熵只刻画符号比例，不描述空间依赖。游程数可作为简单编码代理，但不是最短描述长度；Kolmogorov 复杂性一般不可计算。均衡的周期序列与随机序列可有相同单点熵。',question:'比较规则 90 和 30 的末代熵、游程数与图样；这些代理指标为何不等价？',ref:'Shannon (1948); Li & Vitányi, An Introduction to Kolmogorov Complexity and Its Applications.'},
+{id:'irreducibility',title:'计算不可约性与涌现的边界',body:'某些系统的预测任务可能没有通用捷径，但具体命题必须说明预测目标、模型和复杂度。图样复杂、初值敏感、不可判定与计算不可约性并不等价。宏观规律可能比微观轨迹更容易预测。',question:'能否直接计算规则 90 的某个时刻，而不逐代展开？',ref:'Wolfram, A New Kind of Science (2002), theoretical perspective.'}
+];
